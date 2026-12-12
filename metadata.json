@@ -1,0 +1,6 @@
+{
+  "name": "DIMO Learning",
+  "description": "اپلیکیشن یادگیری زبان دیمو لرن؛ آموزش تعاملی زبان با بازی‌های کوتاه، مسیر یادگیری مرحله‌ای و ذخیره‌سازی آفلاین.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
